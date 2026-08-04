@@ -1,0 +1,9 @@
+﻿# WorkBuddy 内部内存/配置（不进仓库）
+.workbuddy/
+
+# 临时文件
+_sizecheck.txt
+
+# 系统/编辑器
+.DS_Store
+Thumbs.db
