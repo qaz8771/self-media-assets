@@ -3,6 +3,11 @@
 
 # 临时文件
 _sizecheck.txt
+_gitinit.txt
+# GitHub token 临时文件（含密钥，绝对不能进仓库）
+_ghtoken.txt
+_ghuser.txt
+_gh*.txt
 
 # 系统/编辑器
 .DS_Store
